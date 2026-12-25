@@ -1,0 +1,8 @@
+Things to measure
+* make sure to measure my GPU compute efficiency (MFU)
+* #FLOPs
+* perplexity?
+
+
+What if:
+* Each expert has its own learned down projection
